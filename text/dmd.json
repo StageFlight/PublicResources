@@ -1,58 +1,58 @@
 {
     "messages": {
-        "pre": "Welcome Creatures! An unofficial birthday event begins at",
+        "pre": "The show starts at",
         "inter": "",
-        "post": "Thank you for visiting!\nSoar high, and fly safe!",
-        "logo": false,
+        "post": "Thank you for coming  <3",
+        "logo": true,
         "hasLomg": false,
         "lomgTileSize": "0.3333",
         "lomgLogosPerRow": 3,
         "title": "DJ SCHEDULE",
-        "tagline": "DANCE TOGETHER, FLY TOGETHER",
+        "tagline": "Dimensional",
         "logoCacheVersion": 1
     },
     "displayActive": [
         {
-            "start": 1789602600,
-            "finish": 1789613700
+            "start": 1797645000,
+            "finish": 1797660300
         }
     ],
     "performers": [
         {
-            "name": "Milo",
-            "startTime": 1789603200,
-            "setLength": 30,
+            "name": "Rocky",
+            "startTime": 1797645600,
+            "setLength": 56,
             "logoId": 0,
-            "genre": "Multi-Genre",
-            "credits": "Lighting & all visuals: Milo"
+            "genre": "Drum & Bass",
+            "credits": "Lighting: Shambler"
         },
         {
-            "name": "ValueFactory",
-            "startTime": 1789605000,
-            "setLength": 60,
-            "logoId": 2,
-            "genre": "Drum and Bass - Club Nothing Replay",
-            "credits": "Original Mix: ValueFactory\nLighting: Milo"
-        },
-        {
-            "name": "Moonglow",
-            "startTime": 1789608600,
+            "name": "Dao",
+            "startTime": 1797649200,
             "setLength": 60,
             "logoId": 1,
-            "genre": "Atmospheric & Moonglow - SF 3.14 Replay",
-            "credits": "DJ, Visuals, Producer & Post-Production: Frosty\nLighting: Micca, Talos, BoxerFox & nullreff\nVisuals: Micca, Johari, Gab, ValueFactory & nullreff\nFX: ValueFactory, nullreff, Happyrobot33, Windyote & Raeschen\nVideo Production: Gab"
+            "genre": "Trap",
+            "credits": "Lighting: Shambler"
         },
         {
-            "name": "Windworks",
-            "startTime": 1789612200,
-            "setLength": 20,
-            "logoId": 6,
-            "genre": "Fireworks & Drone Show - SF 3 Replay",
-            "credits": "Stage Team: Windyote, Happyrobot33, Rowan & Talos\nMusic mix: ValueFactory"
+            "name": "grrimm",
+            "startTime": 1797652800,
+            "setLength": 60,
+            "logoId": 2,
+            "genre": "Trap, Dubstep & Basshouse",
+            "credits": "Lighting: Shambler"
+        },
+        {
+            "name": "FRAME PERFECT",
+            "startTime": 1797656400,
+            "setLength": 56,
+            "logoId": 3,
+            "genre": "Future Bass",
+            "credits": "VJ: Frame Perfect\nLighting: Shambler"
         },
         {
             "name": "Close",
-            "startTime": 1789613400,
+            "startTime": 1797660000,
             "setLength": 5,
             "logoId": 7,
             "genre": "",
