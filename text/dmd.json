@@ -3,7 +3,7 @@
         "pre": "The show starts at",
         "inter": "",
         "post": "Thank you for coming  <3",
-        "logo": true,
+        "logo": false,
         "hasLomg": false,
         "lomgTileSize": "0.3333",
         "lomgLogosPerRow": 3,
