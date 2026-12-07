@@ -1,0 +1,100 @@
+{
+    "nextEvent": {
+        "message": "This is text to tease the next StageFlight event starting:",
+        "startTime": 1798761600
+    },
+    "worlds": [
+        {
+            "worldName": "StageFlight",
+            "worldId": "wrld_4957c74a-9dc3-411e-9837-93bb737b377a",
+            "worldVersion": 3,
+            "events": [
+                {
+                    "name": "StageFlight 3.4 - The Avali Takeover",
+                    "date": 1788030000,
+                    "tagline": "DANCE TOGETHER, FLY TOGETHER",
+                    "description": "So the Avali <b>insisted</b> they deserved their own themed event at Stage Flight...",
+                    "logoMatrixId": 0,
+                    "logoOffsetId": 10,
+                    "flagMatrixId": 0,
+                    "flagOffsetId": 0,
+                    "color": "FF850C",
+                    "logoWide": false,
+                    "credits": "Executive Producer: Micca\nStream Director: Talos\nTalent Coordinator: Literally Marty\nDrone FX Lead: Windyote\nProject Manager: ValueFactory\nWorld Team: Micca, Happyrobot33, Torvid, Nidonocu, ValueFactory, Krazen, Icyvarix, Literally Marty, Pammematth, Korvyn, Fenli, Teybob, Windyote, Sierrlen, Rowan, Kestrel & Sabiryth\nStream Team: Talos, Orca, Adolpha, MetalBull, Miniontoby, Freya Sky, Jere, Thistle, Prototype, Neo-Snivy, Byte, leb, MitchSirco, Sasithya, Sierrlen, Treble Sketch, Spine, Stroacol, DJ Lynx, Victor Ryan, Giautum, BvnnyDog, Gus Grissom, Miniontoby, Orca, Scar7752 & Eslar\nModeration Team: Purpzie, Kiro Whitefin, Univision, Firon, Literally Marty & econeiric\n'Heartbeat on the Wind' - StageFlight Theme: Hiyu\nSpecial Thanks: Firon, Larscis, nullreff, Furality, VRCDN & VRChat",
+                    "fullShowDMXVodAvailable": true,
+                    "fullShow3DJVodAvailable": true,
+                    "performances": [
+                        {
+                            "name": "Jere",
+                            "fullShowDMXStartTimeIndex": "0m",
+                            "fullShow3DJStartTimeIndex": "0m",
+                            "individualDMXAvailable": true,
+                            "individual3DJAvailable": true,
+                            "setLength": 60,
+                            "logoMatrixId": 8,
+                            "logoOffsetId": 2,
+                            "genre": "Uplifting Trance",
+                            "credits": "Stage Team: Treble Sketch, Jere, Thistle, Goggs, Kuropper, Beanthing, Windyote, Happyrobot33, All_Night, ValueFactory\nActors: V8Addict, Thistle, Jere, Treble Sketch, LemonadeLyric, Das Right, DrKirth, Squeegy7, Feffy~, VinceBorzoi & Stacker_\nSpecial Thanks: Cynra & Frosty"
+                        }
+                    ]
+                },
+                {
+                    "name": "Wide Test Event",
+                    "date": 1789931346,
+                    "tagline": "Test Tag",
+                    "description": "Test Message",
+                    "logoMatrixId": 0,
+                    "logoOffsetId": 4,
+                    "color": "000000",
+                    "logoWide": true,
+                    "credits": "Test Credits",
+                    "fullShowDMXVodAvailable": false,
+                    "fullShow3DJVodAvailable": false,
+                    "performances": [
+                        {
+                            "name": "Test Performer",
+                            "setLength": 5,
+                            "individualDMXAvailable": false,
+                            "individual3DJAvailable": false,
+                            "logoMatrixId": -1,
+                            "logoOffsetId": -1,
+                            "lomgMatrixId": 0,
+                            "lomgOffsetStartId": 0,
+                            "lomgCount": 2,
+                            "genre": "Noises",
+                            "credits": "Test Credits"
+                        }
+                    ]
+                },
+                {
+                    "name": "Test Event",
+                    "date": 1789931346,
+                    "tagline": "Test Tag",
+                    "description": "Test Message",
+                    "logoMatrixId": 0,
+                    "logoOffsetId": 15,
+                    "color": "000000",
+                    "logoWide": false,
+                    "credits": "Test Credits",
+                    "fullShowDMXVodAvailable": false,
+                    "fullShow3DJVodAvailable": false,
+                    "performances": [
+                        {
+                            "name": "Test Performer",
+                            "setLength": 5,
+                            "individualDMXAvailable": false,
+                            "individual3DJAvailable": false,
+                            "logoMatrixId": -1,
+                            "logoOffsetId": -1,
+                            "lomgMatrixId": 0,
+                            "lomgOffsetStartId": 0,
+                            "lomgCount": 2,
+                            "genre": "Noises",
+                            "credits": "Test Credits"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
